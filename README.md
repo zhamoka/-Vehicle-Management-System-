@@ -28,6 +28,9 @@ The project uses different access modifiers:\
 public – allows methods and classes to be accessed from other classes.\
 protected – allows subclasses to access the brand and year fields.\
 private – protects fields such as driver, doors, and fuelType.\
+Screenshots
+
+![Program Output](screenshots2/output.png)
 
 5- How to Run the Program\
 1.Open the project in IntelliJ IDEA.\
