@@ -39,6 +39,9 @@ Screenshots
 2.Make sure Java JDK is installed.\
 3.Open Main.java.\
 4.Click the Run button.\
+cd src
+javac *.java
+java Main\
 5.The program will print the vehicle and driver information to the console.\
 Reflection\
 Working on this project helped me learn how inheritance works in Java. I practiced making an abstract class (Vehicle) and subclasses (Car, Motorcycle, Truck). I also learned about method overriding with startEngine(), stopEngine(), and displayInfo(). Using an array of Vehicle objects and a loop in Main helped me see how to handle multiple objects. I learned how to use super to call the parent class constructor and methods. Finally, assigning Driver objects to vehicles showed me how to link different classes together (composition/aggregation).
