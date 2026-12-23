@@ -30,9 +30,9 @@ protected – allows subclasses to access the brand and year fields.\
 private – protects fields such as driver, doors, and fuelType.\
 Screenshots
 
-![Program Output](screenshots2/output.png)
-![Program Output](screenshots2/output2.png)
-![Program Output](screenshots2/output3.png)
+![Program Output](docs/output.png)
+![Program Output](docs/output2.png)
+![Program Output](docs/output3.png)
 
 5- How to Run the Program\
 1.Open the project in IntelliJ IDEA.\
