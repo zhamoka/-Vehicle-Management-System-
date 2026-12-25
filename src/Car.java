@@ -8,15 +8,18 @@ public class Car extends Vehicle {
         this.doors = doors;
         this.fuelType = fuelType;
     }
-
+    
+    @Override
     public void startEngine() {
         System.out.println("Car engine started");
     }
-
+    
+    @Override
     public void stopEngine() {
         System.out.println("Car engine stopped");
     }
-
+    
+    @Override
     public void displayInfo() {
         super.displayInfo();
         System.out.println("Doors: " + doors);
